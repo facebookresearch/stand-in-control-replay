@@ -1,0 +1,41 @@
+{
+  "generated": {
+    "other": {
+      "controls": 47,
+      "domain_any": 2,
+      "domain_gray": 0,
+      "frozen_any": 1,
+      "frozen_gray": 0
+    },
+    "other_drawing": {
+      "controls": 13,
+      "domain_any": 0,
+      "domain_gray": 0,
+      "frozen_any": 0,
+      "frozen_gray": 0
+    }
+  },
+  "retrieved": {
+    "other": {
+      "controls": 162,
+      "domain_any": 23,
+      "domain_gray": 15,
+      "frozen_any": 33,
+      "frozen_gray": 15
+    },
+    "other_drawing": {
+      "controls": 98,
+      "domain_any": 21,
+      "domain_gray": 19,
+      "frozen_any": 24,
+      "frozen_gray": 19
+    },
+    "sketch": {
+      "controls": 268,
+      "domain_any": 268,
+      "domain_gray": 150,
+      "frozen_any": 150,
+      "frozen_gray": 150
+    }
+  }
+}

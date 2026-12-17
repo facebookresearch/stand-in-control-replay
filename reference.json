@@ -1,0 +1,20 @@
+{
+  "generated": {
+    "controls": 60,
+    "domain_any": 2,
+    "domain_gray": 0,
+    "drawing_gray": 0,
+    "frozen_any": 1,
+    "frozen_gray": 0,
+    "sketch_gray": 0
+  },
+  "retrieved": {
+    "controls": 528,
+    "domain_any": 312,
+    "domain_gray": 184,
+    "drawing_gray": 169,
+    "frozen_any": 207,
+    "frozen_gray": 184,
+    "sketch_gray": 150
+  }
+}
